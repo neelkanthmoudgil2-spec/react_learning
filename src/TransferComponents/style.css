@@ -1,0 +1,23 @@
+body {
+  font-family: sans-serif;
+}
+
+.container {
+  display: flex;
+  justify-content: start;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+.List {
+  margin: 0 30px;
+}
